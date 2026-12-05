@@ -1,4 +1,4 @@
-name: EssentialsGUI
+﻿name: EssentialsGUI
 main: com.earth2me.essentials.Essentials
 # Note to developers: This next line cannot change, or the automatic versioning system will break.
 version: ${full.version}
@@ -631,8 +631,10 @@ permissions:
     children:
       essentials.gamemode.*: true
   essentials.afk:
+    default: true
     description: Allows access to the /afk command
   essentials.afk.message:
+    default: true
     description: Allows the player to set a custom AFK message
   essentials.afk.others:
     description: Allows the player to set another player's AFK status
@@ -644,6 +646,7 @@ permissions:
   essentials.antioch:
     description: Allows access to the /antioch command
   essentials.back:
+    default: true
     description: Allows access to the /back command
   essentials.back.others:
     description: Allows access to the /back command for other players
@@ -658,10 +661,12 @@ permissions:
   essentials.backup:
     description: Allows access to the /backup command
   essentials.balance:
+    default: true
     description: Allows access to the /balance command
   essentials.balance.others:
     description: Allows view other players balance with the /balance command
   essentials.balancetop:
+    default: true
     description: Allows access to the /balancetop command
   essentials.balancetop.force:
     description: Allows access to force refresh the balancetop list
@@ -727,6 +732,7 @@ permissions:
   essentials.commandcooldowns.bypass.<commandname>:
     description: Allows the bypassing of the cooldown for a specific command
   essentials.compass:
+    default: true
     description: Allows access to the /compass command
   essentials.condense:
     description: Allows access to the /condense command
@@ -743,8 +749,10 @@ permissions:
   essentials.delwarp:
     description: Allows access to the /delwarp command
   essentials.depth:
+    default: true
     description: Allows access to the /depth command
   essentials.disposal:
+    default: true
     description: Allows access to the /disposal command
   essentials.eco:
     description: Allows access to the /eco command
@@ -757,6 +765,7 @@ permissions:
   essentials.enchantments.<enchantment>:
     description: Allows the bearer to use a specific enchantment with the /enchant command
   essentials.enderchest:
+    default: true
     description: Allows access to the /enderchest command
   essentials.enderchest.modify:
     description: Allows the bearer to modify other players enderchests
@@ -821,6 +830,7 @@ permissions:
     default: true
     description: Allows access to the /fly command
   essentials.fly.safelogin:
+    default: true
     description: Bearers of this permission will be put into fly mode if they log in while in the air
   essentials.fly.others:
     description: Allows access to the /fly command for other players
@@ -848,6 +858,7 @@ permissions:
   essentials.gc:
     description: Allows access to the /gc command
   essentials.getpos:
+    default: true
     description: Allows access to the /getpos command
   essentials.getpos.others:
     description: Allows access to the /getpos command for other players
@@ -864,6 +875,7 @@ permissions:
   essentials.god.pvp:
     description: Allows the bearer to attack players while in god mode
   essentials.hat:
+    default: true
     description: Allows access to the /hat command
   essentials.hat.prevent-type.<item-name>:
     description: Prevents the player from using the /hat command with the specified item
@@ -875,10 +887,12 @@ permissions:
   essentials.heal.others:
     description: Allows access to the /heal command for other players
   essentials.help:
+    default: true
     description: Allows access to the /help command
   essentials.help.<plugin-name>:
     description: Allows access to the /help command for a specific plugin
   essentials.helpop:
+    default: true
     description: Allows access to the /helpop command
   essentials.helpop.receive:
     description: Allows the bearer to receive helpop messages
@@ -889,8 +903,10 @@ permissions:
   essentials.kill.force:
     description: Allows the bearer to be killed by /kill even if their death is canceled
   essentials.suicide:
+    default: true
     description: Allows access to the /suicide command for multiple players
   essentials.home:
+    default: true
     description: Allows access to the /home command
   essentials.home.compass:
     default: false
@@ -898,14 +914,17 @@ permissions:
   essentials.home.others:
     description: Allows access to teleport to other players homes with the /home command
   essentials.home.bed:
+    default: true
     description: Allows access to the /home command for beds
   essentials.ice:
     description: Allows access to the /ice command
   essentials.ice.others:
     description: Allows access to the /ice command for other players
   essentials.ignore:
+    default: true
     description: Allows access to the /ignore command
   essentials.info:
+    default: true
     description: Allows access to the /info command
   essentials.invsee:
     description: Allows access to the /invsee command
@@ -993,6 +1012,7 @@ permissions:
   essentials.kickall.exempt:
     description: Prevents the player from being kicked by /kickall
   essentials.kit:
+    default: true
     description: Allows access to the /kit command
   essentials.kit.exemptdelay:
     default: false
@@ -1000,6 +1020,7 @@ permissions:
   essentials.kit.others:
     description: Allows access to the /kit command for other players
   essentials.kits.*:
+    default: true
     description: Allows access to all kits
   essentials.kits.<kit-name>:
     description: Allows access to a specific kit
@@ -1012,12 +1033,15 @@ permissions:
   essentials.lightning.others:
     description: Allows access to the /lightning command for other players
   essentials.list:
+    default: true
     description: Allows access to the /list command
   essentials.list.hidden:
     description: Allow access to view hidden players in the /list command
   essentials.mail:
+    default: true
     description: Allows access to the /mail command
   essentials.mail.send:
+    default: true
     description: Allows access to send mail with the /mail command
   essentials.mail.sendall:
     description: Allows access to send mail to all players with the /mail command
@@ -1028,18 +1052,22 @@ permissions:
   essentials.mail.clearall:
     description: Allows access to clear all mail with the /mail command
   essentials.me:
+    default: true
     description: Allows access to the /me command
   essentials.more:
     description: Allows access to the /more command
   essentials.motd:
+    default: true
     description: Allows access to the /motd command
   essentials.msg:
+    default: true
     description: Allows access to the /msg command
   essentials.msg.format:
     description: Allows access to the /msg command with formatting text
   essentials.msg.magic:
     description: Allows access to the /msg command with magic text
   essentials.msg.color:
+    default: true
     description: Allows access to the /msg command with color text
   essentials.msg.rgb:
     description: Allows access to the /msg command with RGB text
@@ -1048,6 +1076,7 @@ permissions:
   essentials.msg.multiple:
     description: Allows access to send messages to multiple players with the /msg command
   essentials.msgtoggle:
+    default: true
     description: Allows access to the /msgtoggle command
   essentials.msgtoggle.others:
     description: Allows access to the /msgtoggle command for other players
@@ -1065,6 +1094,7 @@ permissions:
   essentials.mute.offline:
     description: Allows access to mute offline players
   essentials.near:
+    default: true
     description: Allows access to the /near command
   essentials.near.maxexempt:
     description: Allows the bearer to bypass the radius limit for the /near command
@@ -1074,8 +1104,10 @@ permissions:
     default: false
     description: If the player should be excluded from near lookups.
   essentials.nick:
+    default: true
     description: Allows access to the /nick command
   essentials.nick.color:
+    default: true
     description: Allows access to the /nick command with color text
   essentials.nick.format:
     description: Allows access to the /nick command with formatting text
@@ -1104,16 +1136,20 @@ permissions:
   essentials.oversizedstacks:
     description: Allows the bearer to spawn oversized stacks
   essentials.pay:
+    default: true
     description: Allows access to the /pay command
   essentials.pay.multiple:
     description: Allows access to pay multiple players with the /pay command
   essentials.pay.offline:
     description: Allows access to pay offline players with the /pay command
   essentials.payconfirmtoggle:
+    default: true
     description: Allows access to the /payconfirmtoggle command
   essentials.paytoggle:
+    default: true
     description: Allows access to the /paytoggle command
   essentials.ping:
+    default: true
     description: Allows access to the /ping command
   essentials.potion:
     description: Allows access to the /potion command
@@ -1142,8 +1178,10 @@ permissions:
   essentials.rtoggle:
     description: Allows access to the /rtoggle command
   essentials.realname:
+    default: true
     description: Allows access to the /realname command
   essentials.recipe:
+    default: true
     description: Allows access to the /recipe command
   essentials.remove:
     description: Allows access to the /remove command
@@ -1160,8 +1198,10 @@ permissions:
   essentials.rest.others:
     description: Allows access to the /rest command for other players
   essentials.rules:
+    default: true
     description: Allows access to the /rules command
   essentials.seen:
+    default: true
     description: Allows access to the /seen command
   essentials.seen.banreason:
     description: Allows access to the /seen command with ban reason
@@ -1188,12 +1228,16 @@ permissions:
       essentials.seen.firstlogin: true
       essentials.seen.whitelist: true
   essentials.sell:
+    default: true
     description: Allows access to the /sell command
   essentials.sell.bulk:
+    default: true
     description: Allows access to bulk sell items with the /sell command
   essentials.sell.hand:
+    default: true
     description: Allows access to sell the item in hand with the /sell command
   essentials.sethome:
+    default: true
     description: Allows access to the /sethome command
   essentials.renamehome:
     description: Allows access to the /renamehome command
@@ -1203,6 +1247,7 @@ permissions:
     default: false
     description: Allows the player to right click a bed during daytime to update their 'bed' home.
   essentials.sethome.multiple:
+    default: true
     description: Allows access to set multiple homes with the /sethome command
   essentials.sethome.multiple.<set name>:
     description: Raises the limit of homes to a specific number defined in the config
@@ -1211,6 +1256,7 @@ permissions:
   essentials.sethome.others:
     description: Allows access to set other players homes with the /sethome command
   essentials.delhome:
+    default: true
     description: Allows access to the /delhome command
   essentials.delhome.others:
     description: Allows access to delete other players homes with the /delhome command
@@ -1322,6 +1368,7 @@ permissions:
   essentials.tp:
     description: Allows access to the /tp command
   essentials.tpauto:
+    default: true
     description: Allows access to the /tpauto command
   essentials.tpauto.others:
     description: Allows access to the /tpauto command for other players
@@ -1332,18 +1379,23 @@ permissions:
   essentials.tpoffline:
     description: Allows access to the /tpoffline command
   essentials.tpa:
+    default: true
     description: Allows access to the /tpa command
   essentials.tpaall:
     description: Allows access to the /tpaall command
   essentials.tpacancel:
+    default: true
     description: Allows access to the /tpaccept command
   essentials.tpaccept:
+    default: true
     description: Allows access to the /tpaccept command
   essentials.tpahere:
+    default: true
     description: Allows access to the /tpahere command
   essentials.tpall:
     description: Allows access to the /tpall command
   essentials.tpdeny:
+    default: true
     description: Allows access to the /tpdeny command
   essentials.tphere:
     description: Allows access to the /tphere command
@@ -1354,10 +1406,12 @@ permissions:
   essentials.tppos:
     description: Allows access to the /tppos command
   essentials.tptoggle:
+    default: true
     description: Allows access to the /tptoggle command
   essentials.tptoggle.others:
     description: Allows access to the /tptoggle command for other players
   essentials.tpr:
+    default: true
     description: Allows access to the /tpr command
   essentials.settpr:
     description: Allows access to the /settpr command
@@ -1391,16 +1445,19 @@ permissions:
   essentials.version:
     description: Allows access to the /version command
   essentials.warp:
+    default: true
     description: Allows access to the /warp command
   essentials.warp.overwrite.*:
     description: Allows the bearer to overwrite all warps
   essentials.warp.overwrite.<warp-name>:
     description: Allows the bearer to overwrite a specific warp
   essentials.warp.list:
+    default: true
     description: Allows access to the /warp list command
   essentials.warp.others:
     description: Allows access to the /warp command for other players
   essentials.warpinfo:
+    default: true
     description: Allows access to the /warpinfo command
   essentials.weather:
     description: Allows access to the /weather command
@@ -1409,24 +1466,32 @@ permissions:
   essentials.whois.ip:
     description: Allows access to the /whois command with IP address
   essentials.workbench:
+    default: true
     description: Allows access to the /workbench command
   essentials.anvil:
+    default: true
     description: Allows access to the /anvil command
   essentials.cartographytable:
+    default: true
     description: Allows access to the /cartographytable command
   essentials.grindstone:
+    default: true
     description: Allows access to the /grindstone command
   essentials.loom:
+    default: true
     description: Allows access to the /loom command
   essentials.stonecutter:
+    default: true
     description: Allows access to the /stonecutter command
   essentials.smithingtable:
+    default: true
     description: Allows access to the /smithingtable command
   essentials.world:
     description: Allows access to the /world command
   essentials.worlds.<world-name>:
     description: Allows access to the specific world with various commands
   essentials.worth:
+    default: true
     description: Allows access to the /worth command
   essentials.signs.break.balance:
     description: Allows the bearer to break balance signs
@@ -1562,6 +1627,7 @@ permissions:
     default: false
     description: Controls whether players keep their inventory on death.
   essentials.playtime:
+    default: true
     description: Allows access to the /playtime command
   essentials.playtime.others:
     description: Allows access to the /playtime command for other players

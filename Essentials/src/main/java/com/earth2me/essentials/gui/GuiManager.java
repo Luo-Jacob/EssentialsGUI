@@ -233,15 +233,17 @@ public class GuiManager {
         });
 
         // Bottom Bar
-        gui.setButton(45, GuiHolder.createItem(
-                Material.TOTEM_OF_UNDYING,
-                t(player, "main.god.name"),
-                Collections.singletonList(t(player, "main.god.lore", godStatus)),
-                user.isGodModeEnabled()
-        ), e -> {
-            player.performCommand("god");
-            ess.scheduleSyncDelayedTask(() -> openMainMenu(player), 2L);
-        });
+        if (player.isOp() || player.hasPermission("essentials.god")) {
+            gui.setButton(45, GuiHolder.createItem(
+                    Material.TOTEM_OF_UNDYING,
+                    t(player, "main.god.name"),
+                    Collections.singletonList(t(player, "main.god.lore", godStatus)),
+                    user.isGodModeEnabled()
+            ), e -> {
+                player.performCommand("god");
+                ess.scheduleSyncDelayedTask(() -> openMainMenu(player), 2L);
+            });
+        }
 
         gui.setButton(49, GuiHolder.createItem(Material.BARRIER, t(player, "gui.btn.close")),
                 e -> player.closeInventory());
