@@ -24,6 +24,7 @@ public class GuiConfig implements IConf {
     private boolean autoDetectLanguage = false;
     private boolean playSounds = true;
     private boolean allowPlayerLanguageSwitch = true;
+    private boolean shiftFOpenMenu = true;
 
     private String currencyName = "coin";
 
@@ -74,6 +75,7 @@ public class GuiConfig implements IConf {
         }
         this.playSounds = config.getBoolean("play-sounds", true);
         this.allowPlayerLanguageSwitch = config.getBoolean("allow-player-language-switch", true);
+        this.shiftFOpenMenu = config.getBoolean("shift-f-open-menu", true);
 
         final String cur = config.getString("currency.name", "coin");
         this.currencyName = (cur == null || cur.trim().isEmpty()) ? "coin" : cur.trim();
@@ -137,6 +139,10 @@ public class GuiConfig implements IConf {
 
     public boolean isAllowPlayerLanguageSwitch() {
         return allowPlayerLanguageSwitch;
+    }
+
+    public boolean isShiftFOpenMenu() {
+        return shiftFOpenMenu;
     }
 
     public String getCurrencyName() {

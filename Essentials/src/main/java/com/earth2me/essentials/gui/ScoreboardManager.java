@@ -121,7 +121,7 @@ public class ScoreboardManager implements Listener {
             setLine(board, 3, GuiLang.get(lang, "sb.ping", ChatColor.translateAlternateColorCodes('&', pingColor + ping + " ms")));
             setLine(board, 4, GuiLang.get(lang, "sb.dimension", dim));
             setLine(board, 5, "&8&m------------------ ");
-            setLine(board, 6, "&7/menu");
+            setLine(board, 6, "&7/menu  &8|  &7Shift+F");
         } catch (final Throwable ignored) {
         }
     }

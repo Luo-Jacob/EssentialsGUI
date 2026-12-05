@@ -7,6 +7,7 @@ import org.bukkit.event.EventPriority;
 import org.bukkit.event.Listener;
 import org.bukkit.event.inventory.InventoryClickEvent;
 import org.bukkit.event.inventory.InventoryDragEvent;
+import org.bukkit.event.player.PlayerSwapHandItemsEvent;
 import org.bukkit.inventory.Inventory;
 import org.bukkit.inventory.InventoryHolder;
 
@@ -58,5 +59,25 @@ public class GuiListener implements Listener {
         if (holder instanceof GuiHolder) {
             event.setCancelled(true);
         }
+    }
+
+    @EventHandler(priority = EventPriority.HIGH, ignoreCancelled = true)
+    public void onSwapHandItems(final PlayerSwapHandItemsEvent event) {
+        final Player player = event.getPlayer();
+        if (!player.isSneaking()) {
+            return;
+        }
+        final GuiConfig config = guiManager.getConfig();
+        if (!config.isShiftFOpenMenu()) {
+            return;
+        }
+        if (!config.isEnabled() && !guiManager.hasAdminPermission(player)) {
+            return;
+        }
+        if (!player.isOp() && !player.hasPermission("essentials.menu")) {
+            return;
+        }
+        event.setCancelled(true);
+        guiManager.openMainMenu(player);
     }
 }

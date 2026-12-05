@@ -13,7 +13,7 @@
 ## Features / 功能特性
 
 - **Paper 26.2 Native Support**：Compiled against `io.papermc.paper:paper-api:26.2.build.135-stable` (Java 25), all 9 modules (`EssentialsGUI`, `Spawn`, `Chat`, `Protect`, `AntiBuild`, `Discord`, `DiscordLink`, `GeoIP`, `XMPP`) updated and verified.
-- **Minimalist Main Menu (`/menu`)**：Clean glass-framed dashboard for Homes, Warps, Kits (with live cooldown & item preview), Online Players, Help Center, and Admin Control Panel.
+- **Minimalist Main Menu (`/menu` or `Shift + F`)**：Clean glass-framed dashboard for Homes, Warps, Kits (with live cooldown & item preview), Online Players, Help Center, and Admin Control Panel.
 - **Coin Economy & Daily Check-in (`/menu daily`)**：Unified `coin` currency across Essentials, Vault, GUIs, and Scoreboard; configurable daily reward + streak bonus.
 - **Free Utilities for Non-OP Players**：Non-OP players can freely toggle `/fly` and use `/heal` & `/feed` via GUI or commands (configurable in `gui.yml`).
 - **Taxed Transfers (`/menu pay <player> [amount]`)**：Command or preset GUI transfer with OP-configurable tax rate (default `5%`).

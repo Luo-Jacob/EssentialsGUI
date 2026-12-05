@@ -13,6 +13,8 @@ language: en
 
 play-sounds: true
 allow-player-language-switch: true
+# Press Shift + F (Sneak + Swap Hand Items) to open the main menu
+shift-f-open-menu: true
 
 # Currency settings
 currency:
