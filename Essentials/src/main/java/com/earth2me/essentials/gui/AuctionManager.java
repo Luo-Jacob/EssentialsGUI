@@ -296,6 +296,9 @@ public class AuctionManager {
         }
 
         final double minBid = getMinimumNextBid(listing);
+        if (Double.isNaN(bidAmount) || Double.isInfinite(bidAmount) || bidAmount <= 0.0) {
+            return new ActionResult(false, "bid_too_low", minBid);
+        }
         final double roundedBid = round2(bidAmount);
         if (roundedBid < minBid) {
             return new ActionResult(false, "bid_too_low", minBid);

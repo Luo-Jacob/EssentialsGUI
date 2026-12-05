@@ -250,6 +250,10 @@ public class Commandmenu extends EssentialsCommand {
         final GuiConfig cfg = guiManager.getConfig();
         try {
             final double val = Double.parseDouble(args[2]);
+            if (Double.isNaN(val) || Double.isInfinite(val) || val < 0.0) {
+                player.sendMessage(GuiLang.get(lang, "prefix") + GuiLang.get(lang, "config.usage"));
+                return;
+            }
             switch (key) {
                 case "daily":
                     cfg.setDailyReward(val);
@@ -314,6 +318,10 @@ public class Commandmenu extends EssentialsCommand {
         }
         try {
             final double price = Double.parseDouble(args[3]);
+            if (Double.isNaN(price) || Double.isInfinite(price) || price <= 0.0) {
+                player.sendMessage(GuiLang.get(lang, "prefix") + GuiLang.get(lang, "market.admin.usage"));
+                return;
+            }
             if ("addbuy".equals(action)) {
                 guiManager.getMarketManager().addBuyEntry(id, hand, price);
             } else {
@@ -344,6 +352,10 @@ public class Commandmenu extends EssentialsCommand {
         if ("add".equals(action) && args.length >= 5) {
             try {
                 final double price = Double.parseDouble(args[3]);
+                if (Double.isNaN(price) || Double.isInfinite(price) || price < 0.0) {
+                    player.sendMessage(GuiLang.get(lang, "prefix") + GuiLang.get(lang, "titles.admin.usage"));
+                    return;
+                }
                 final String display = getFinalArg(args, 4);
                 guiManager.getTitleManager().addOrUpdateTitle(id, display, price, "", Material.NAME_TAG);
                 player.sendMessage(GuiLang.get(lang, "prefix") + GuiLang.get(lang, "titles.admin.updated", id));
