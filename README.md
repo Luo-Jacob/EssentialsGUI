@@ -13,19 +13,19 @@
 ## Features / 功能特性
 
 - **Paper 26.2 Native Support**：Compiled against `io.papermc.paper:paper-api:26.2.build.135-stable` (Java 25), all 9 modules (`EssentialsGUI`, `Spawn`, `Chat`, `Protect`, `AntiBuild`, `Discord`, `DiscordLink`, `GeoIP`, `XMPP`) updated and verified.
-- **Minimalist Main Menu (`/essgui` / `/menu`)**：Clean glass-framed dashboard for Homes, Warps, Kits (with live cooldown & item preview), Online Players, Help Center, and Admin Control Panel.
-- **Coin Economy & Daily Check-in (`/essgui daily`)**：Unified `coin` currency across Essentials, Vault, GUIs, and Scoreboard; configurable daily reward + streak bonus.
+- **Minimalist Main Menu (`/menu`)**：Clean glass-framed dashboard for Homes, Warps, Kits (with live cooldown & item preview), Online Players, Help Center, and Admin Control Panel.
+- **Coin Economy & Daily Check-in (`/menu daily`)**：Unified `coin` currency across Essentials, Vault, GUIs, and Scoreboard; configurable daily reward + streak bonus.
 - **Free Utilities for Non-OP Players**：Non-OP players can freely toggle `/fly` and use `/heal` & `/feed` via GUI or commands (configurable in `gui.yml`).
-- **Taxed Transfers (`/essgui pay <player> [amount]`)**：Command or preset GUI transfer with OP-configurable tax rate (default `5%`).
-- **Server Market (`/essgui servermarket`)**：Buy from server & Sell to server tabs, Shift-click bulk buy / Sell-All, fully customizable in `servermarket.yml` or in-game with `/essgui marketadmin`.
-- **Auction House (`/essgui auction`)**：
-  - List **any item** (full NBT/enchantment/custom metadata preserved) as **Buy-Now** (`/essgui auction sell <price>`) or **Auction/Bid** (`/essgui auction bid <startPrice>`).
+- **Taxed Transfers (`/menu pay <player> [amount]`)**：Command or preset GUI transfer with OP-configurable tax rate (default `5%`).
+- **Server Market (`/menu servermarket`)**：Buy from server & Sell to server tabs, Shift-click bulk buy / Sell-All, fully customizable in `servermarket.yml` or in-game with `/menu marketadmin`.
+- **Auction House (`/menu auction`)**：
+  - List **any item** (full NBT/enchantment/custom metadata preserved) as **Buy-Now** (`/menu auction sell <price>`) or **Auction/Bid** (`/menu auction bid <startPrice>`).
   - Default **7-day** listing duration and **10** active listings per player (OP configurable).
   - **Prepaid Escrow & Auto-Refund**：Bids are held in escrow; outbid players are immediately refunded (even if offline!).
-  - **Claim Box (`/essgui auction claim`)**：Won, expired, or cancelled items are safely delivered to the player's Claim Box — zero item loss even when offline or inventory is full.
-- **Titles Shop & Chat Format (`/essgui titles`)**：Buy & equip chat titles with `coin` (`titles.yml` / `/essgui titleadmin`); chat automatically displays `[Dimension] [Title] Player » message`.
+  - **Claim Box (`/menu auction claim`)**：Won, expired, or cancelled items are safely delivered to the player's Claim Box — zero item loss even when offline or inventory is full.
+- **Titles Shop & Chat Format (`/menu titles`)**：Buy & equip chat titles with `coin` (`titles.yml` / `/menu titleadmin`); chat automatically displays `[Dimension] [Title] Player » message`.
 - **Flicker-Free Scoreboard**：Displays **Player Name**, **Coins (`coin`)**, **Ping (`ms`)**, and **Dimension (Overworld / Nether / The End)** in real time.
-- **Bilingual (EN / 简体中文)**：Default English, switchable per-player via `/essgui lang` or the Main Menu button, or server-wide in `gui.yml` (`en` / `zh_CN` / `auto`).
+- **Bilingual (EN / 简体中文)**：Default English, switchable per-player via `/menu lang` or the Main Menu button, or server-wide in `gui.yml` (`en` / `zh_CN` / `auto`).
 
 ---
 
@@ -44,21 +44,21 @@
 
 | Command | Description | Permission | Default |
 |---|---|---|---|
-| `/essgui` (`/menu`) | Open the minimalist Main Menu | `essentials.essgui` | `true` |
-| `/essgui daily` | Claim daily `coin` check-in reward | `essentials.essgui` | `true` |
-| `/essgui pay <player> [amount]` | Send `coin` (with tax) or open Pay GUI | `essentials.essgui` | `true` |
-| `/essgui servermarket` | Open Server Market (Buy / Sell) | `essentials.essgui` | `true` |
-| `/essgui auction` | Open Auction House (Browse / My / Claim) | `essentials.essgui` | `true` |
-| `/essgui auction sell <price>` | List held item as Buy-Now | `essentials.essgui` | `true` |
-| `/essgui auction bid <price>` | List held item as Auction | `essentials.essgui` | `true` |
-| `/essgui auction offer <id> <amount>` | Place custom bid on an auction | `essentials.essgui` | `true` |
-| `/essgui titles` | Open Titles Shop | `essentials.essgui` | `true` |
-| `/essgui lang [en\|zh_CN]` | Switch GUI & Scoreboard language | `essentials.essgui` | `true` |
-| `/essgui admin` | Open Admin Control Panel | `essentials.gui.admin` | `op` |
-| `/essgui config <daily\|tax\|auctiondays\|auctionmax\|auctiontax> <value>` | Edit economy/auction settings live | `essentials.gui.admin` | `op` |
-| `/essgui marketadmin <addbuy\|addsell\|delbuy\|delsell> <id> [price]` | Manage Server Market items from hand | `essentials.gui.admin` | `op` |
-| `/essgui titleadmin <add\|del> <id> [price] [display...]` | Manage purchasable titles | `essentials.gui.admin` | `op` |
-| `/essgui reload` | Reload all GUI, Market & Title configs | `essentials.gui.admin` | `op` |
+| `/menu` | Open the minimalist Main Menu | `essentials.menu` | `true` |
+| `/menu daily` | Claim daily `coin` check-in reward | `essentials.essgui` | `true` |
+| `/menu pay <player> [amount]` | Send `coin` (with tax) or open Pay GUI | `essentials.essgui` | `true` |
+| `/menu servermarket` | Open Server Market (Buy / Sell) | `essentials.essgui` | `true` |
+| `/menu auction` | Open Auction House (Browse / My / Claim) | `essentials.essgui` | `true` |
+| `/menu auction sell <price>` | List held item as Buy-Now | `essentials.essgui` | `true` |
+| `/menu auction bid <price>` | List held item as Auction | `essentials.essgui` | `true` |
+| `/menu auction offer <id> <amount>` | Place custom bid on an auction | `essentials.essgui` | `true` |
+| `/menu titles` | Open Titles Shop | `essentials.essgui` | `true` |
+| `/menu lang [en\|zh_CN]` | Switch GUI & Scoreboard language | `essentials.essgui` | `true` |
+| `/menu admin` | Open Admin Control Panel | `essentials.gui.admin` | `op` |
+| `/menu config <daily\|tax\|auctiondays\|auctionmax\|auctiontax> <value>` | Edit economy/auction settings live | `essentials.gui.admin` | `op` |
+| `/menu marketadmin <addbuy\|addsell\|delbuy\|delsell> <id> [price]` | Manage Server Market items from hand | `essentials.gui.admin` | `op` |
+| `/menu titleadmin <add\|del> <id> [price] [display...]` | Manage purchasable titles | `essentials.gui.admin` | `op` |
+| `/menu reload` | Reload all GUI, Market & Title configs | `essentials.gui.admin` | `op` |
 
 ---
 

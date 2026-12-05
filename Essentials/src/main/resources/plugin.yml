@@ -1,4 +1,4 @@
-﻿name: EssentialsGUI
+name: EssentialsGUI
 main: com.earth2me.essentials.Essentials
 # Note to developers: This next line cannot change, or the automatic versioning system will break.
 version: ${full.version}
@@ -143,10 +143,10 @@ commands:
     description: Reloads essentials.
     usage: /<command>
     aliases: [eessentials, ess, eess, essversion]
-  essgui:
+  menu:
     description: Opens the EssentialsGUI menu.
     usage: /<command> [homes|warps|kits|players|daily|pay|servermarket|auction|titles|admin|help|lang|reload]
-    aliases: [menu, egui, emenu, essmenu, esgui]
+    aliases: [emenu, essgui, egui, essmenu, esgui]
   exp:
     description: Give, set, reset, or look at a players experience.
     usage: /<command> [reset|show|set|give] [playername [amount]]
@@ -1631,9 +1631,9 @@ permissions:
     description: Allows access to the /playtime command
   essentials.playtime.others:
     description: Allows access to the /playtime command for other players
-  essentials.essgui:
+  essentials.menu:
     default: true
-    description: Allows access to the /essgui and /menu GUI commands
+    description: Allows access to the /menu GUI command
   essentials.gui.admin:
     default: op
     description: Allows access to the EssentialsX Admin Control Panel GUI

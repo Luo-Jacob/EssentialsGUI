@@ -19,7 +19,7 @@ import java.util.Collections;
 import java.util.List;
 import java.util.Locale;
 
-public class Commandessgui extends EssentialsCommand {
+public class Commandmenu extends EssentialsCommand {
     private static final List<String> SUBCOMMANDS = Arrays.asList(
             "homes", "warps", "kits", "players", "daily", "pay",
             "servermarket", "auction", "titles", "admin", "help", "lang",
@@ -31,8 +31,8 @@ public class Commandessgui extends EssentialsCommand {
     private static final List<String> MARKET_ADMIN_SUBS = Arrays.asList("addbuy", "addsell", "delbuy", "delsell");
     private static final List<String> TITLE_ADMIN_SUBS = Arrays.asList("add", "del");
 
-    public Commandessgui() {
-        super("essgui");
+    public Commandmenu() {
+        super("menu");
     }
 
     @Override

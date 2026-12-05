@@ -1,6 +1,6 @@
 # =====================================================================
 # EssentialsGUI Configuration (Paper 26.2 Edition)
-# Reload with /ess reload or /essgui reload
+# Reload with /ess reload or /menu reload
 # =====================================================================
 
 enabled: true
@@ -18,14 +18,14 @@ allow-player-language-switch: true
 currency:
   name: "coin"
 
-# Daily Check-in settings (OP editable via gui.yml or /essgui config daily <amount>)
+# Daily Check-in settings (OP editable via gui.yml or /menu config daily <amount>)
 daily-checkin:
   enabled: true
   reward: 100.0
   streak-bonus: 20.0
   max-streak-bonus: 200.0
 
-# Player-to-player transfer settings (/essgui pay <player> <amount>)
+# Player-to-player transfer settings (/menu pay <player> <amount>)
 pay:
   # Tax rate as decimal: 0.05 = 5%, 0.0 = no tax
   tax-rate: 0.05
@@ -36,11 +36,11 @@ free-utilities:
   allow-non-op-fly: true
   allow-non-op-heal-feed: true
 
-# Server Market settings (/essgui servermarket)
+# Server Market settings (/menu servermarket)
 server-market:
   enabled: true
 
-# Auction House settings (/essgui auction)
+# Auction House settings (/menu auction)
 auction:
   enabled: true
   # Default listing duration in hours (168 = 7 days / 1 week)

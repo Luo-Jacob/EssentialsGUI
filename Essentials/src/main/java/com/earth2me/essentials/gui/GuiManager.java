@@ -314,7 +314,7 @@ public class GuiManager {
     }
 
     // =========================================================================
-    // 2. TAXED PAY SYSTEM (/essgui pay <player> [amount])
+    // 2. TAXED PAY SYSTEM (/menu pay <player> [amount])
     // =========================================================================
     public void executeTaxedPay(final Player sender, final Player target, final double rawAmount) {
         if (target == null || !target.isOnline()) {
@@ -401,7 +401,7 @@ public class GuiManager {
     }
 
     // =========================================================================
-    // 3. SERVER MARKET GUI (/essgui servermarket)
+    // 3. SERVER MARKET GUI (/menu servermarket)
     // =========================================================================
     public void openServerMarketMenu(final Player player, final boolean sellTab, final int requestedPage) {
         if (!config.isServerMarketEnabled() && !hasAdminPermission(player)) {
@@ -497,7 +497,7 @@ public class GuiManager {
     }
 
     // =========================================================================
-    // 4. AUCTION HOUSE GUI (/essgui auction)
+    // 4. AUCTION HOUSE GUI (/menu auction)
     // tab: 0 = Browse, 1 = My Listings, 2 = Claim Box
     // =========================================================================
     public void openAuctionMenu(final Player player, final int tab, final int requestedPage) {
@@ -717,7 +717,7 @@ public class GuiManager {
     }
 
     // =========================================================================
-    // 5. TITLES SHOP GUI (/essgui titles)
+    // 5. TITLES SHOP GUI (/menu titles)
     // =========================================================================
     public void openTitlesMenu(final Player player, final int requestedPage) {
         final List<TitleManager.TitleDefinition> titles = titleManager.getAllTitles();
@@ -1205,7 +1205,7 @@ public class GuiManager {
         });
 
         gui.setButton(34, GuiHolder.createItem(Material.EMERALD_BLOCK, t(player, "admin.reload.name"), t(player, "admin.reload.lore")),
-                e -> runCmd(player, "essgui reload", true));
+                e -> runCmd(player, "menu reload", true));
 
         gui.setButton(45, GuiHolder.createItem(Material.ARROW, t(player, "gui.btn.back")), e -> openMainMenu(player));
         gui.setButton(49, GuiHolder.createItem(Material.BARRIER, t(player, "gui.btn.close")), e -> player.closeInventory());
@@ -1315,7 +1315,7 @@ public class GuiManager {
         switch (cat) {
             case 0:
                 return Arrays.asList(
-                        new HelpEntry(Material.NETHER_STAR, "/essgui (/menu)", "help.desc.essgui"),
+                        new HelpEntry(Material.NETHER_STAR, "/menu", "help.desc.essgui"),
                         new HelpEntry(Material.WHITE_BED, "/sethome [name]", "help.desc.sethome"),
                         new HelpEntry(Material.OAK_DOOR, "/home [name]", "help.desc.home"),
                         new HelpEntry(Material.ENDER_PEARL, "/warp [name]", "help.desc.warp"),
@@ -1327,31 +1327,31 @@ public class GuiManager {
                 );
             case 1:
                 return Arrays.asList(
-                        new HelpEntry(Material.SUNFLOWER, "/essgui daily", "help.desc.daily"),
-                        new HelpEntry(Material.GOLD_INGOT, "/essgui pay <player> [amount]", "help.desc.pay"),
-                        new HelpEntry(Material.EMERALD, "/essgui servermarket", "help.desc.market"),
-                        new HelpEntry(Material.GOLD_BLOCK, "/essgui auction", "help.desc.auction"),
-                        new HelpEntry(Material.DIAMOND, "/essgui auction sell <price>", "help.desc.auction_sell"),
-                        new HelpEntry(Material.CLOCK, "/essgui auction bid <price>", "help.desc.auction_bid"),
+                        new HelpEntry(Material.SUNFLOWER, "/menu daily", "help.desc.daily"),
+                        new HelpEntry(Material.GOLD_INGOT, "/menu pay <player> [amount]", "help.desc.pay"),
+                        new HelpEntry(Material.EMERALD, "/menu servermarket", "help.desc.market"),
+                        new HelpEntry(Material.GOLD_BLOCK, "/menu auction", "help.desc.auction"),
+                        new HelpEntry(Material.DIAMOND, "/menu auction sell <price>", "help.desc.auction_sell"),
+                        new HelpEntry(Material.CLOCK, "/menu auction bid <price>", "help.desc.auction_bid"),
                         new HelpEntry(Material.PAPER, "/bal & /baltop", "help.desc.balance"),
-                        new HelpEntry(Material.CHEST, "/essgui kits", "help.desc.kit")
+                        new HelpEntry(Material.CHEST, "/menu kits", "help.desc.kit")
                 );
             case 2:
                 return Arrays.asList(
-                        new HelpEntry(Material.NAME_TAG, "/essgui titles", "help.desc.titles"),
+                        new HelpEntry(Material.NAME_TAG, "/menu titles", "help.desc.titles"),
                         new HelpEntry(Material.WRITABLE_BOOK, "/msg <player> <msg>", "help.desc.msg"),
                         new HelpEntry(Material.FEATHER, "/r <msg>", "help.desc.reply"),
                         new HelpEntry(Material.CRAFTING_TABLE, "/wb & /ec", "help.desc.workbench"),
-                        new HelpEntry(Material.BOOK, "/essgui lang [en|zh_CN]", "help.desc.lang")
+                        new HelpEntry(Material.BOOK, "/menu lang [en|zh_CN]", "help.desc.lang")
                 );
             case 3:
             default:
                 return Arrays.asList(
-                        new HelpEntry(Material.COMMAND_BLOCK, "/essgui admin", "help.desc.admin"),
-                        new HelpEntry(Material.REDSTONE, "/essgui config <key> <value>", "help.desc.config"),
-                        new HelpEntry(Material.EMERALD_BLOCK, "/essgui marketadmin ...", "help.desc.marketadmin"),
-                        new HelpEntry(Material.NAME_TAG, "/essgui titleadmin ...", "help.desc.titleadmin"),
-                        new HelpEntry(Material.REPEATER, "/essgui reload", "help.desc.essreload")
+                        new HelpEntry(Material.COMMAND_BLOCK, "/menu admin", "help.desc.admin"),
+                        new HelpEntry(Material.REDSTONE, "/menu config <key> <value>", "help.desc.config"),
+                        new HelpEntry(Material.EMERALD_BLOCK, "/menu marketadmin ...", "help.desc.marketadmin"),
+                        new HelpEntry(Material.NAME_TAG, "/menu titleadmin ...", "help.desc.titleadmin"),
+                        new HelpEntry(Material.REPEATER, "/menu reload", "help.desc.essreload")
                 );
         }
     }

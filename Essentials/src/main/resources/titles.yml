@@ -1,7 +1,7 @@
 # =====================================================================
 # EssentialsGUI Titles Configuration
-# Players can purchase and equip titles using coins (/essgui titles)
-# OP can edit this file or use /essgui titleadmin
+# Players can purchase and equip titles using coins (/menu titles)
+# OP can edit this file or use /menu titleadmin
 # =====================================================================
 
 titles:

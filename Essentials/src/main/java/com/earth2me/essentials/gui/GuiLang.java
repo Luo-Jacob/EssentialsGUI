@@ -59,15 +59,15 @@ public final class GuiLang {
 
         put("main.market.name", "&aServer Market", "&a服务器商店");
         put("main.market.lore1", "&7Buy items & sell goods to server.", "&7向服务器购买物品或出售收购品。");
-        put("main.market.lore2", "&8/essgui servermarket", "&8/essgui servermarket");
+        put("main.market.lore2", "&8/menu servermarket", "&8/menu servermarket");
 
         put("main.auction.name", "&6Auction House", "&6玩家拍卖行");
         put("main.auction.lore1", "&7Buy-now & bid on player items.", "&7浏览竞拍或一口价购买玩家物品。");
-        put("main.auction.lore2", "&8/essgui auction", "&8/essgui auction");
+        put("main.auction.lore2", "&8/menu auction", "&8/menu auction");
 
         put("main.titles.name", "&eTitles", "&e称号商店");
         put("main.titles.lore1", "&7Purchase & equip chat titles.", "&7使用 coin 购买并佩戴个性称号。");
-        put("main.titles.lore2", "&8/essgui titles", "&8/essgui titles");
+        put("main.titles.lore2", "&8/menu titles", "&8/menu titles");
 
         put("main.daily.name", "&aDaily Check-in", "&a每日签到");
         put("main.daily.ready", "&a✔ Ready! Reward: &6{0}", "&a✔ 可签到！今日奖励: &6{0}");
@@ -119,7 +119,7 @@ public final class GuiLang {
         put("pay.tax_info", "&7Transfer Tax: &e{0}%", "&7当前转账税率: &e{0}%");
         put("pay.btn.name", "&6Send {0}", "&6转账 {0}");
         put("pay.btn.lore", "&7Recipient gets: &a{0} &8(Tax: {1})", "&7对方实收: &a{0} &8（税费: {1}）");
-        put("pay.usage", "&eUsage: &f/essgui pay <player> [amount]", "&e用法：&f/essgui pay <玩家名> [金额]");
+        put("pay.usage", "&eUsage: &f/menu pay <player> [amount]", "&e用法：&f/menu pay <玩家名> [金额]");
         put("pay.self", "&cYou cannot pay yourself.", "&c不能给自己转账。");
         put("pay.invalid_amount", "&cInvalid amount. Minimum is &6{0}&c.", "&c金额无效，最低转账额度为 &6{0}&c。");
         put("pay.no_money", "&cInsufficient coins! You need &6{0}&c.", "&c金币不足！你需要 &6{0}&c。");
@@ -147,7 +147,7 @@ public final class GuiLang {
         put("market.inv_full", "&cYour inventory is full!", "&c你的背包已满！");
         put("market.empty", "&7No items configured yet.", "&7暂未配置商品。");
         put("market.admin.updated", "&aServer Market updated: &f{0}", "&a服务器商店已更新：&f{0}");
-        put("market.admin.usage", "&eUsage: &f/essgui marketadmin <addbuy|addsell|delbuy|delsell> <id> [price]", "&e用法：&f/essgui marketadmin <addbuy|addsell|delbuy|delsell> <ID> [价格]");
+        put("market.admin.usage", "&eUsage: &f/menu marketadmin <addbuy|addsell|delbuy|delsell> <id> [price]", "&e用法：&f/menu marketadmin <addbuy|addsell|delbuy|delsell> <ID> [价格]");
 
         // Auction House
         put("auction.browse.title", "&8✦ &6Auction House &7({0})", "&8✦ &6玩家拍卖行 &7({0})");
@@ -158,8 +158,8 @@ public final class GuiLang {
         put("auction.tab.claim", "&bClaim Box &7({0})", "&b待领取仓库 &7({0})");
         put("auction.how.name", "&fHow to List", "&f如何上架物品");
         put("auction.how.lore1", "&7Hold any item in your hand:", "&7手持任意物品输入指令：");
-        put("auction.how.lore2", "&a/essgui auction sell <price> &8(Buy-Now)", "&a/essgui auction sell <价格> &8（一口价）");
-        put("auction.how.lore3", "&6/essgui auction bid <price> &8(Auction)", "&6/essgui auction bid <起拍价> &8（竞拍）");
+        put("auction.how.lore2", "&a/menu auction sell <price> &8(Buy-Now)", "&a/menu auction sell <价格> &8（一口价）");
+        put("auction.how.lore3", "&6/menu auction bid <price> &8(Auction)", "&6/menu auction bid <起拍价> &8（竞拍）");
         put("auction.how.lore4", "&7Max: &f{0} items &8| &7Duration: &f{1}h", "&7上限: &f{0} 件 &8| &7时长: &f{1} 小时");
         put("auction.mode.buynow", "&a[Buy-Now]", "&a[一口价]");
         put("auction.mode.bid", "&6[Auction]", "&6[竞拍]");
@@ -181,12 +181,12 @@ public final class GuiLang {
         put("auction.listed", "&aListed item (&f#{0}&a) for &6{1}&a!", "&a物品上架成功（编号 &f#{0}&a），价格 &6{1}&a！");
         put("auction.bought", "&aPurchase successful! Paid &6{0}&a.", "&a购买成功！花费 &6{0}&a。");
         put("auction.bid_ok", "&aBid placed for &6{0}&a! Coins held in escrow.", "&a出价成功！已预付托管 &6{0}&a。");
-        put("auction.bid_hint", "&eCustom bid: &f/essgui auction offer {0} <amount> &7(Min: &6{1}&7)", "&e自定义出价：&f/essgui auction offer {0} <金额> &7（最低: &6{1}&7）");
+        put("auction.bid_hint", "&eCustom bid: &f/menu auction offer {0} <amount> &7(Min: &6{1}&7)", "&e自定义出价：&f/menu auction offer {0} <金额> &7（最低: &6{1}&7）");
         put("auction.outbid_refund", "&eYou were outbid by &f{0}&e! Refunded &6{1}&e.", "&e你的竞拍被 &f{0} &e顶掉了，已自动退还 &6{1}&e！");
         put("auction.cancelled_refund", "&eAn auction you bid on was cancelled. Refunded &6{0}&e.", "&e你竞拍的物品已被管理员下架，已退还 &6{0}&e。");
         put("auction.sold_notify", "&aYour auction item was bought by &f{0} &afor &6{1}&a!", "&a你的拍卖物品已被 &f{0} &a拍得，到账 &6{1}&a！");
-        put("auction.won_notify", "&aYou won an auction (&6{0}&a)! Claim your item in &f/essgui auction claim&a.", "&a恭喜竞拍成功（&6{0}&a）！请打开 &f/essgui auction claim &a领取物品。");
-        put("auction.expired_notify", "&eOne of your auction listings expired. Reclaim it in &f/essgui auction claim&e.", "&e你有拍卖物品已到期流拍，请在 &f/essgui auction claim &e领回。");
+        put("auction.won_notify", "&aYou won an auction (&6{0}&a)! Claim your item in &f/menu auction claim&a.", "&a恭喜竞拍成功（&6{0}&a）！请打开 &f/menu auction claim &a领取物品。");
+        put("auction.expired_notify", "&eOne of your auction listings expired. Reclaim it in &f/menu auction claim&e.", "&e你有拍卖物品已到期流拍，请在 &f/menu auction claim &e领回。");
         put("auction.claimed", "&aItem claimed from your Claim Box!", "&a已从待领取仓库取出物品！");
         put("auction.cancelled_ok", "&aListing cancelled! Item returned to Claim Box.", "&a已下架！物品已退回至待领取仓库。");
         put("auction.err.no_item", "&cHold the item you want to list in your main hand.", "&c请先将要上架的物品拿在主手上。");
@@ -207,12 +207,12 @@ public final class GuiLang {
         put("titles.bought", "&aPurchased and equipped title {0}&a!", "&a成功购买并佩戴称号 {0}&a！");
         put("titles.equipped_msg", "&aEquipped title {0}&a!", "&a已佩戴称号 {0}&a！");
         put("titles.unequipped_msg", "&7Title unequipped.", "&7已卸下当前称号。");
-        put("titles.admin.usage", "&eUsage: &f/essgui titleadmin <add|del> <id> [price] [display...]", "&e用法：&f/essgui titleadmin <add|del> <ID> [价格] [显示文本...]");
+        put("titles.admin.usage", "&eUsage: &f/menu titleadmin <add|del> <id> [price] [display...]", "&e用法：&f/menu titleadmin <add|del> <ID> [价格] [显示文本...]");
         put("titles.admin.updated", "&aTitle &f{0} &asaved!", "&a称号 &f{0} &a已保存！");
         put("titles.admin.deleted", "&aTitle &f{0} &adeleted!", "&a称号 &f{0} &a已删除！");
 
         // OP Config
-        put("config.usage", "&eUsage: &f/essgui config <daily|tax|auctiondays|auctionmax|auctiontax> <value>", "&e用法：&f/essgui config <daily|tax|auctiondays|auctionmax|auctiontax> <数值>");
+        put("config.usage", "&eUsage: &f/menu config <daily|tax|auctiondays|auctionmax|auctiontax> <value>", "&e用法：&f/menu config <daily|tax|auctiondays|auctionmax|auctiontax> <数值>");
         put("config.updated", "&aUpdated &f{0} &ato &e{1}&a!", "&a已将 &f{0} &a设置为 &e{1}&a！");
 
         // Homes GUI
@@ -298,7 +298,7 @@ public final class GuiLang {
         put("admin.econ.lore1", "&7Daily Reward: &6{0}", "&7每日签到: &6{0}");
         put("admin.econ.lore2", "&7Pay Tax: &e{0}%  &8|  &7Auction Max: &f{1}", "&7转账税率: &e{0}%  &8|  &7拍卖上限: &f{1}");
         put("admin.econ.lore3", "&7Auction Duration: &f{0}h", "&7拍卖时长: &f{0} 小时");
-        put("admin.econ.lore4", "&8Click for /essgui config commands", "&8点击查看 OP 配置指令");
+        put("admin.econ.lore4", "&8Click for /menu config commands", "&8点击查看 OP 配置指令");
 
         // Admin Player Management
         put("aplayer.title", "&8✦ &cManage: &f{0}", "&8✦ &c管理: &f{0}");
@@ -338,7 +338,7 @@ public final class GuiLang {
         put("help.cmd.click_hint", "&8Click to print in chat", "&8点击在聊天框显示");
         put("help.cmd.chat", "&6{0} &8- &f{1}", "&6{0} &8- &f{1}");
 
-        put("help.desc.essgui", "Open the EssentialsGUI main menu (/essgui or /menu)", "打开 EssentialsGUI 主菜单（/essgui 或 /menu）");
+        put("help.desc.essgui", "Open the EssentialsGUI main menu (/menu)", "打开 EssentialsGUI 主菜单（/menu）");
         put("help.desc.sethome", "Save current location as a home (/sethome [name])", "保存当前位置为家（/sethome [名称]）");
         put("help.desc.home", "Teleport to a saved home (/home [name])", "传送到已保存的家（/home [名称]）");
         put("help.desc.warp", "Teleport to a server warp (/warp [name])", "传送到服务器地标（/warp [名称]）");
@@ -348,26 +348,26 @@ public final class GuiLang {
         put("help.desc.fly", "Free flight toggle for all players (/fly)", "所有玩家可自由开关飞行（/fly）");
         put("help.desc.heal", "Free health & hunger restore (/heal, /feed)", "免费恢复生命与饱食度（/heal, /feed）");
 
-        put("help.desc.daily", "Claim daily coin reward (/essgui daily)", "每日签到领取 coin 奖励（/essgui daily）");
-        put("help.desc.pay", "Send coins with tax (/essgui pay <player> [amount])", "向玩家转账 coin（含税率：/essgui pay <玩家> [金额]）");
-        put("help.desc.market", "Open Server Market buy/sell GUI (/essgui servermarket)", "打开服务器购买/收购商店（/essgui servermarket）");
-        put("help.desc.auction", "Open Auction House (/essgui auction)", "打开玩家拍卖行（/essgui auction）");
-        put("help.desc.auction_sell", "List held item as Buy-Now (/essgui auction sell <price>)", "将手中物品一口价上架（/essgui auction sell <价格>）");
-        put("help.desc.auction_bid", "List held item as Auction (/essgui auction bid <startPrice>)", "将手中物品竞拍上架（/essgui auction bid <起拍价>）");
+        put("help.desc.daily", "Claim daily coin reward (/menu daily)", "每日签到领取 coin 奖励（/menu daily）");
+        put("help.desc.pay", "Send coins with tax (/menu pay <player> [amount])", "向玩家转账 coin（含税率：/menu pay <玩家> [金额]）");
+        put("help.desc.market", "Open Server Market buy/sell GUI (/menu servermarket)", "打开服务器购买/收购商店（/menu servermarket）");
+        put("help.desc.auction", "Open Auction House (/menu auction)", "打开玩家拍卖行（/menu auction）");
+        put("help.desc.auction_sell", "List held item as Buy-Now (/menu auction sell <price>)", "将手中物品一口价上架（/menu auction sell <价格>）");
+        put("help.desc.auction_bid", "List held item as Auction (/menu auction bid <startPrice>)", "将手中物品竞拍上架（/menu auction bid <起拍价>）");
         put("help.desc.balance", "Check your coin balance (/bal, /baltop)", "查询 coin 余额与财富榜（/bal, /baltop）");
-        put("help.desc.kit", "Claim or preview kits (/essgui kits)", "领取或预览礼包（/essgui kits）");
+        put("help.desc.kit", "Claim or preview kits (/menu kits)", "领取或预览礼包（/menu kits）");
 
-        put("help.desc.titles", "Buy & equip chat titles (/essgui titles)", "用 coin 购买并佩戴称号（/essgui titles）");
+        put("help.desc.titles", "Buy & equip chat titles (/menu titles)", "用 coin 购买并佩戴称号（/menu titles）");
         put("help.desc.msg", "Send private message (/msg <player> <msg>)", "私聊玩家（/msg <玩家> <消息>）");
         put("help.desc.reply", "Reply to last message (/r <msg>)", "回复私聊（/r <消息>）");
         put("help.desc.workbench", "Open portable workbench (/wb) or enderchest (/ec)", "随身工作台（/wb）与末影箱（/ec）");
-        put("help.desc.lang", "Switch GUI language EN/中文 (/essgui lang)", "切换中英文界面（/essgui lang）");
+        put("help.desc.lang", "Switch GUI language EN/中文 (/menu lang)", "切换中英文界面（/menu lang）");
 
-        put("help.desc.admin", "Open Admin Panel GUI (/essgui admin)", "打开管理员控制面板（/essgui admin）");
-        put("help.desc.config", "OP economy/auction config (/essgui config <key> <val>)", "OP 设置签到/税率/拍卖配置（/essgui config）");
-        put("help.desc.marketadmin", "OP manage market (/essgui marketadmin <addbuy|addsell|delbuy|delsell>)", "OP 管理服务器商店商品与价格（/essgui marketadmin）");
-        put("help.desc.titleadmin", "OP manage titles (/essgui titleadmin <add|del> <id> [price] [display])", "OP 管理可购买称号（/essgui titleadmin）");
-        put("help.desc.essreload", "Reload all configs (/essgui reload or /ess reload)", "重载全部配置文件（/essgui reload）");
+        put("help.desc.admin", "Open Admin Panel GUI (/menu admin)", "打开管理员控制面板（/menu admin）");
+        put("help.desc.config", "OP economy/auction config (/menu config <key> <val>)", "OP 设置签到/税率/拍卖配置（/menu config）");
+        put("help.desc.marketadmin", "OP manage market (/menu marketadmin <addbuy|addsell|delbuy|delsell>)", "OP 管理服务器商店商品与价格（/menu marketadmin）");
+        put("help.desc.titleadmin", "OP manage titles (/menu titleadmin <add|del> <id> [price] [display])", "OP 管理可购买称号（/menu titleadmin）");
+        put("help.desc.essreload", "Reload all configs (/menu reload or /ess reload)", "重载全部配置文件（/menu reload）");
     }
 
     private GuiLang() {

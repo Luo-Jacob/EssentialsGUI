@@ -1,10 +1,10 @@
 # =====================================================================
-# EssentialsGUI Server Market Configuration (/essgui servermarket)
+# EssentialsGUI Server Market Configuration (/menu servermarket)
 # OP can edit this file directly or use:
-#   /essgui marketadmin addbuy <id> <price>
-#   /essgui marketadmin addsell <id> <price>
-#   /essgui marketadmin delbuy <id>
-#   /essgui marketadmin delsell <id>
+#   /menu marketadmin addbuy <id> <price>
+#   /menu marketadmin addsell <id> <price>
+#   /menu marketadmin delbuy <id>
+#   /menu marketadmin delsell <id>
 # =====================================================================
 
 buy:
