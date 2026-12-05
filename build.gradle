@@ -1,0 +1,14 @@
+plugins {
+    id("essentials.parent-build-logic")
+}
+
+group = "net.essentialsx"
+version = "2.22.1-26.2"
+
+project.ext {
+    GIT_COMMIT = !indraGit.isPresent() ? "paper-26.2" : indraGit.commit().abbreviate(7).name()
+    GIT_DEPTH = GitUtil.commitsSinceLastTag(project) ?: 0
+    GIT_BRANCH = indraGit.isPresent() ? GitUtil.headBranchName(project) : "26.2-gui"
+
+    FULL_VERSION = version.toString()
+}

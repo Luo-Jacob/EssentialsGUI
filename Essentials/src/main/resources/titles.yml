@@ -1,0 +1,42 @@
+# =====================================================================
+# EssentialsGUI Titles Configuration
+# Players can purchase and equip titles using coins (/essgui titles)
+# OP can edit this file or use /essgui titleadmin
+# =====================================================================
+
+titles:
+  explorer:
+    display: "&a[Explorer]"
+    price: 200.0
+    description: "For adventurers roaming the Overworld."
+    icon: COMPASS
+  builder:
+    display: "&e[Builder]"
+    price: 300.0
+    description: "Master of architecture and design."
+    icon: BRICKS
+  merchant:
+    display: "&6[Merchant]"
+    price: 500.0
+    description: "Skilled trader of the market and auction house."
+    icon: GOLD_INGOT
+  knight:
+    display: "&b[Knight]"
+    price: 800.0
+    description: "Sworn defender of the realm."
+    icon: DIAMOND_SWORD
+  scholar:
+    display: "&3[Scholar]"
+    price: 1000.0
+    description: "Keeper of ancient wisdom and enchantments."
+    icon: ENCHANTED_BOOK
+  star:
+    display: "&d[Starlight]"
+    price: 2000.0
+    description: "Shining brightly across all dimensions."
+    icon: NETHER_STAR
+  legend:
+    display: "&6&l[Legend]"
+    price: 5000.0
+    description: "A prestigious title for true server legends."
+    icon: DRAGON_EGG

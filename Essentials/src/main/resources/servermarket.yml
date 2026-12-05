@@ -1,0 +1,100 @@
+# =====================================================================
+# EssentialsGUI Server Market Configuration (/essgui servermarket)
+# OP can edit this file directly or use:
+#   /essgui marketadmin addbuy <id> <price>
+#   /essgui marketadmin addsell <id> <price>
+#   /essgui marketadmin delbuy <id>
+#   /essgui marketadmin delsell <id>
+# =====================================================================
+
+buy:
+  oak_log:
+    material: OAK_LOG
+    amount: 16
+    price: 32.0
+  cobblestone:
+    material: COBBLESTONE
+    amount: 64
+    price: 20.0
+  torch:
+    material: TORCH
+    amount: 32
+    price: 24.0
+  cooked_beef:
+    material: COOKED_BEEF
+    amount: 16
+    price: 48.0
+  iron_ingot:
+    material: IRON_INGOT
+    amount: 8
+    price: 80.0
+  gold_ingot:
+    material: GOLD_INGOT
+    amount: 8
+    price: 120.0
+  diamond:
+    material: DIAMOND
+    amount: 1
+    price: 150.0
+  emerald:
+    material: EMERALD
+    amount: 1
+    price: 100.0
+  ender_pearl:
+    material: ENDER_PEARL
+    amount: 4
+    price: 100.0
+  experience_bottle:
+    material: EXPERIENCE_BOTTLE
+    amount: 16
+    price: 160.0
+  golden_apple:
+    material: GOLDEN_APPLE
+    amount: 1
+    price: 200.0
+  elytra:
+    material: ELYTRA
+    amount: 1
+    price: 5000.0
+
+sell:
+  wheat:
+    material: WHEAT
+    amount: 16
+    price: 16.0
+  coal:
+    material: COAL
+    amount: 16
+    price: 24.0
+  iron_ingot:
+    material: IRON_INGOT
+    amount: 1
+    price: 6.0
+  gold_ingot:
+    material: GOLD_INGOT
+    amount: 1
+    price: 10.0
+  diamond:
+    material: DIAMOND
+    amount: 1
+    price: 100.0
+  emerald:
+    material: EMERALD
+    amount: 1
+    price: 60.0
+  netherite_scrap:
+    material: NETHERITE_SCRAP
+    amount: 1
+    price: 400.0
+  rotten_flesh:
+    material: ROTTEN_FLESH
+    amount: 32
+    price: 12.0
+  bone:
+    material: BONE
+    amount: 16
+    price: 16.0
+  gunpowder:
+    material: GUNPOWDER
+    amount: 16
+    price: 32.0
